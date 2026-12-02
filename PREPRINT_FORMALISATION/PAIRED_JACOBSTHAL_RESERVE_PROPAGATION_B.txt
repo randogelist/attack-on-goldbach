@@ -1,0 +1,122 @@
+Strong Goldbach from propagation of the paired Jacobsthal survivor reserve
+B-Tier conditional derivation
+
+Theorem. Assume that the survivor reserve propagates from p_n to p_(n+1)
+as specified in (H) below. Then every even integer N >= 4 is a sum of two
+primes. The finite base reaches p_25 = 97. The universal implication (H)
+is open. The first unverified transition in (H) is 97 to 101.
+
+1. The normalized sieve
+
+Let p_n be the n-th prime, with p_1 = 2, and let P_n be the product of the
+primes through p_n. The paired Jacobsthal function h_2(n) is the least m
+such that for all integers a,b with b-a even there exists i in [1,m] for
+which both a+i and b+i are coprime to P_n.
+
+Put M_n = floor((p_n^2 - p_n - 1)/6) and I_n = {1,...,M_n}. In a window
+of 6 M_n consecutive indices, the restrictions at 2 and 3 leave at least
+one full progression of M_n indices modulo 6. On writing that progression
+as x_0 + 6t, each prime r >= 5 still forbids at most two classes of t.
+If a block of length M_n is fully covered, translate the last survivor
+preceding the block to zero. Such a survivor exists by periodicity and
+the Chinese remainder theorem. The following M_n positions are covered,
+and all forbidden classes are now nonzero. We may enlarge each choice to
+two distinct nonzero classes while preserving coverage. Thus ruling out
+coverage of I_n for these normalized choices gives h_2(n) <= 6 M_n.
+
+2. What must propagate
+
+For n >= 25 an old assignment F chooses exactly two distinct nonzero
+residues modulo each prime from 5 through p_(n-1). Let S_n(F) be the
+positions in I_n surviving F. For a pair C of distinct nonzero residues
+modulo p_n, let L_n(F,C) count the x in S_n(F) with x mod p_n in C. Set
+
+    R_n = min_F |S_n(F)|,          D_n = max_(F,C) L_n(F,C).
+
+For every F and C, at least R_n - D_n positions survive the final prime.
+The two extrema may occur at different F, so R_n > D_n is a sufficient
+test. The open conjecture used in this derivation is
+
+    (H)   For every n >= 25,  R_n > D_n  implies  R_(n+1) > D_(n+1).
+
+The larger window in R_(n+1) includes the old sieve and the exclusions at
+p_n. At the level of one assignment, the count carried forward equals
+
+    |S_(n+1)(F,C)| = |S_n(F)| - L_n(F,C) + G_n(F,C),
+
+where G_n(F,C) counts positions in (M_n,M_(n+1)] surviving F and C. This
+identity identifies what (H) requires. The surviving positions in the new
+part of the window, together with the carried count, must exceed the next
+deletion bound for every old assignment. The identity alone gives no
+uniform lower bound for that count.
+
+3. Finite base and the first open step
+
+Ziller and Morack's Table 1 [1] verifies h_2(k) < p_k^2 - p_k for
+3 <= k <= 21, ending with h_2(21) = 2622 at p_21 = 73. The project's
+previous finite integer-certificate runs give the following upper bounds.
+
+    k     p_k     h_2(k) <=     p_k^2 - p_k
+   22      79          6000            6162
+   23      83          6804            6806
+   24      89          7830            7832
+   25      97          9306            9312
+
+The induction needs a stronger base than the last upper bound in this
+table. In I_25 = [1,1551], the reported reserve run certified R_25 >= 19
+over all 32,076,000 choices at 5,7,11,13,17, bounding every completion
+through 89. At each choice it assigned integer weights in [0,4096]. For each
+remaining prime its deletion cost was the sum of the two largest eligible
+residue-class masses. The integer check forced at least 19 distinct
+surviving positions by verifying
+
+    total weight - sum over remaining primes of their two-class costs
+        > 18 * 4096.
+
+A single 97-class in this window contains at most 16 positions. Along
+that progression the exclusions at 5 and 7 remove at least seven, so at
+most nine old survivors lie in the class [2]. Two classes erase at most
+18. To see that this loss is attained, take T = {0,1,3,6,8,10,11,13,15}.
+The 18 positions in 13+97T and 83+97T avoid the old pairs {1,2} at 5,
+{1,4} at 7, {3,10} at 11, {3,7} at 13, {3,4} at 17 and {2,3} at 19.
+At every remaining old prime r >= 23, at least two nonzero classes miss
+all 18 positions. Choosing these classes retains the 18 positions until
+97, where the pair {13,83} erases them. Thus R_25 >= 19 > 18 = D_25.
+
+At p_26 = 101 the window is [1,1683]. A 101-class contains at most 17
+positions. At 5 and 7 at least eight of those 17 are excluded [2], so
+D_26 <= 18. Proving that every normalized assignment through 97 leaves
+at least 19 positions in [1,1683] would verify this next step. This
+derivation assumes (H) and makes no numerical claim about R_26.
+
+4. Conditional conclusion
+
+By (H) and the base R_25 > D_25, induction gives R_n > D_n for all n >= 25.
+Every normalized final sieve therefore has a survivor, and section 1 gives
+
+    h_2(n) <= 6 M_n < p_n^2 - p_n.
+
+Together with the finite base, this holds for every n >= 3. Ziller and
+Morack's Proposition 3.2 and Corollary 3.1, summarized in Theorem 4.1
+of [3], then imply strong Goldbach. The B-Tier result is the implication
+from (H) to strong Goldbach. A proof of (H) would discharge the remaining
+hypothesis in this route.
+
+Sources and finite evidence
+
+[1] M. Ziller and J. F. Morack, A short note on the computation of the
+    generalised Jacobsthal function for paired progressions, Table 1.
+    https://arxiv.org/abs/1706.03668
+
+[2] Ancillary table to [1], rows 16 and 17, column p_k = 7.
+    https://arxiv.org/src/1706.03668v1/anc/psi_2_min.txt
+
+[3] M. Ziller and J. F. Morack, Divisibility in paired progressions,
+    Goldbach's conjecture, and the infinitude of prime pairs.
+    https://arxiv.org/abs/1706.00317
+
+Project run records used for section 3
+    Paired-Jacobsthal-Finite-Verification.zip
+        result-79.txt, result-83.txt, result-89.txt
+    Paired-Jacobsthal-89-to-97.zip
+        result-97.txt, result-reserve.txt, result-columns.txt
