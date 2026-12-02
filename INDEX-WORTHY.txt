@@ -1,5 +1,12 @@
 GOLDBACH IDENTITY REGISTER
 
+ACTIVE  AHVR_GGH_WEAK_GOLDBACH_B           TERNARY BRIDGE | B-TIER CONDITIONAL
+    Source: PREPRINT_FORMALISATION/AHVR_GGH_WEAK_GOLDBACH_B.md
+    Odd N > 5. The ordered three-prime fiber is the N-th Fourier coefficient of the cube.
+    G3_odd is a prime-weighted sum of the binary identity at even shifts N-p.
+    H_{X,Y}^{WG,sharp} gives G3_odd,w >= (1-Y) M_N > 0 above X. The finite base covers odd 7 <= N < X.
+    Inputs to obtain: phased major-arc error and GGH/Vaughan minor-arc bound for the same cutoff, with effective overlap.
+
 01  GOLDBACH_PARITY_ENERGY_IDENTITY       ROOT | B-TIER DERIVED | A-TIERABLE
     Source: PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md
     For even N >= 4, E_plus - E_minus = phi(N) * (G_ordered - diagonal).

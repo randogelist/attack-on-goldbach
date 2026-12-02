@@ -1,6 +1,14 @@
 # Attack on Goldbach
 
-This project derives exact identities for Goldbach representation counts. Each identity is stated at a fixed even integer $N\ge4$ and remains valid when the count is zero.
+This project derives exact identities for Goldbach representation counts. The first active target is the native ternary route for odd $N>5$.
+
+## First target · native weak Goldbach
+
+The route AHVR_GGH_WEAK_GOLDBACH_B starts from the ordered prime-triple identity
+$
+G_3(N)=\int_0^1\left(\sum_{p<N}(\log p)e^{2\pi i p\alpha}\right)^3 e^{-2\pi iN\alpha}\,d\alpha .
+$
+Phased AHVRPNT estimates on the major arcs, a GGH/Vaughan estimate on the minor arcs, and a finite base are the inputs to the project's conditional proof. The ternary theorem is known unconditionally. The native estimates and their common numerical threshold remain open within the project. [Ternary identity, certificate and first major-arc calculation](PREPRINT_FORMALISATION/AHVR_GGH_WEAK_GOLDBACH_B.md)
 
 ## The even–odd character identity
 

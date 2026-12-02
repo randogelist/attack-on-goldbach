@@ -1,13 +1,14 @@
 PROJECT := attack-on-goldbach
 MODE := B_TIER_DERIVATION
 BRANCH := main
-PROJECT_SCOPE := Derive and index exact identities for Goldbach representation counts at a fixed even N >= 4.
-MESO_TARGET := GOLDBACH_PARITY_ENERGY_IDENTITY
-CONSTRUCTION := ROOT
-ROUTE := STRICT_FINITE_IDENTITY
-PREPARATION := A-TIERABLE for the finite character identity
-EVIDENCE := Mathematical derivation and static dependency inspection
-CANONICAL_SOURCE := PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md
+PROJECT_SCOPE := Derive and index exact identities for Goldbach representation counts.
+MESO_TARGET := AHVR_GGH_WEAK_GOLDBACH_B
+CONSTRUCTION := BRIDGE
+ROUTE := Ternary additive fiber -> phased AHVRPNT major arcs + GGH_VAUGHAN_MINOR_ARC_BLOCK + FINITE_WEAK_GOLDBACH_BASE -> weak Goldbach.
+PREPARATION := B-Tier conditional certificate derived. The native analytic estimates and matching effective threshold remain open.
+EVIDENCE := Finite identities, conditional inequality derivation, prior route recovered, external proof and finite computation referenced.
+CANONICAL_SOURCE := PREPRINT_FORMALISATION/AHVR_GGH_WEAK_GOLDBACH_B.md
+BINARY_ROOT := PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md
 ARITHMETIC_IDENTITIES := PREPRINT_FORMALISATION/ARITHMETIC_IDENTITIES.md
 REGISTER := INDEX-WORTHY.txt
 
