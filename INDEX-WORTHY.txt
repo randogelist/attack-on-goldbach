@@ -54,3 +54,10 @@ ACTIVE  AHVR_GGH_WEAK_GOLDBACH_B           TERNARY BRIDGE | B-TIER CONDITIONAL
     Source: PREPRINT_FORMALISATION/AHVR_GGH_WEAK_GOLDBACH_B.md#a-quantitative-ternary-converse
     For every fixed reduced class, the weighted cumulative triple-count estimate
     with error O_{q,eps}(X^(5/2+eps)) for each eps > 0 is equivalent to Dirichlet GRH and AHVR.
+
+08  PAIRED JACOBSTHAL RESERVE PROPAGATION  STRONG GOLDBACH | B-TIER CONDITIONAL
+    Source: PREPRINT_FORMALISATION/PAIRED_JACOBSTHAL_RESERVE_PROPAGATION_B.txt
+    R_n counts the minimum old survivors. D_n is the maximum deletion at the next sieve prime p_n.
+    Base at p_25=97: R_25 >= 19 > 18 = D_25. If R_n > D_n propagates to n+1 for every n >= 25,
+    the paired Jacobsthal bound holds for every n >= 3, implying strong Goldbach by Ziller–Morack.
+    Open: uniform propagation. First open transition: 97 to 101.
