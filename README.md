@@ -1,21 +1,19 @@
 # Attack on Goldbach
 
-The project asks whether the Riemann hypothesis for all Dedekind zeta functions implies that every even integer $N\ge4$ is a sum of two primes. Dedekind RH is an explicit assumption. The implication is open.
+This project derives exact identities for Goldbach representation counts. Each identity is stated at a fixed even integer $N\ge4$ and remains valid when the count is zero.
 
-## First B-Tier theorem
+## The even–odd character identity
 
-For every character $\chi$ modulo $N$, let $A_\chi(N)=\sum_{p<N}\chi(p)\log p$, with the sum over primes. Write $E_+(N)$ and $E_-(N)$ for the sums of $|A_\chi(N)|^2$ over even and odd characters, respectively. Then, for every even $N\ge4$,
+Let $G(N)$ be the sum of $\log p\log r$ over ordered prime pairs $p+r=N$. Let $D(N)$ be $(\log(N/2))^2$ when $N/2$ is prime and zero otherwise. For every Dirichlet character modulo $N$ put $A_\chi=\sum_{p<N}\chi(p)\log p$, with the sum over primes. Then
 
 $$
 \boxed{\displaystyle
-N\text{ is a sum of two primes}
-\quad\Longleftrightarrow\quad
-N/2\text{ is prime}\quad\text{or}\quad E_+(N)>E_-(N).}
+\sum_{\chi(-1)=1}|A_\chi|^2-\sum_{\chi(-1)=-1}|A_\chi|^2
+=\varphi(N)\bigl(G(N)-D(N)\bigr).}
 $$
 
-The proof counts ordered prime pairs by character orthogonality at the single modulus $N$. The separate term for $N/2$ restores the diagonal pair, whose prime divides the modulus. The finite identity has a complete B-Tier derivation and is ready to attempt in Lean. The pointwise strict inequality remains the research target.
+The sign selects $p+r=N$ by orthogonality. The diagonal pair $(N/2,N/2)$ accounts for the subtraction because its prime divides the modulus. The finite identity has a complete B-Tier derivation.
 
-- [Exact weighted identity, derivation and formalization dependencies](PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md)
-- [Equivalent arithmetic tests, conditional literature and finite coverage](PREPRINT_FORMALISATION/CONDITIONAL_ROUTES.md)
-- [Theorem and dependency register](INDEX-WORTHY.txt)
-- [Project state and pinned workflow](GPT.txt)
+- [Character identity, proof and cyclotomic factorization](PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md)
+- [Three arithmetic expressions for the same weighted count](PREPRINT_FORMALISATION/ARITHMETIC_IDENTITIES.md)
+- [Identity register](INDEX-WORTHY.txt) · [Project state and workflow pin](GPT.txt)

@@ -1,28 +1,26 @@
-GOLDBACH THEOREM AND DEPENDENCY REGISTER
+GOLDBACH IDENTITY REGISTER
 
 01  GOLDBACH_PARITY_ENERGY_IDENTITY       ROOT | B-TIER DERIVED | A-TIERABLE
-    Statement and proof: PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md
+    Source: PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md
     For even N >= 4, E_plus - E_minus = phi(N) * (G_ordered - diagonal).
-    Dependencies: finite character orthogonality at modulus N, positivity of prime log weights, elementary divisibility.
-    Outputs: exact count and the criterion N/2 prime or E_plus > E_minus.
+    Dependencies: finite character orthogonality at modulus N, elementary divisibility.
+    A character vanishes on a nonunit. The missing ordered pair is exactly the equal-prime pair, when present.
 
-02  DEDEKIND_RH_TO_BINARY_GOLDBACH        PROJECT GOAL | OPEN
-    Dependencies: 01 plus strict positivity for every outstanding even N with composite N/2, or a separately proved sufficient route with full coverage.
-    AHVRPNT input: rawCharacterEstimate_of_importedFormula, for a primitive character under ArithmeticHilbertVectorResolvent.
-    Needed: a signed family estimate coupling even and odd characters at the same target modulus.
+02  THREE WEIGHTED ARITHMETIC IDENTITIES  B-TIER DERIVATIONS
+    Source: PREPRINT_FORMALISATION/ARITHMETIC_IDENTITIES.md
+    Primitive-conductor expansion with a local correction for a prime equal to its sieving modulus.
+    Mobius divisor expansion with the exact proper-prime-power subtraction.
+    Cube-root sieve sum minus the weighted count of surviving semiprimes, squares included once.
+    All three evaluate Y_h(N) with the same real weight h and the smaller prime first.
+    For h(p) = log(p) log(N-p), 2 phi(N) Y_h(N) = E_plus - E_minus.
 
-03  ALTERNATIVE EXACT OBLIGATIONS        EQUIVALENT TESTS
-    Source: PREPRINT_FORMALISATION/CONDITIONAL_ROUTES.md
-    Conductor tail: rule out R = -K.
-    Shifted Mobius divisor sum: the signed large-divisor sum exceeds E_pp - K_mu.
-    Rough complement: the number of semiprime survivors is strictly smaller than the total number of survivors.
-    Each test covers every outstanding target, including unbalanced representations.
+03  CYCLOTOMIC PARITY FACTORIZATION       CLASSICAL INPUT | DERIVED LOGARITHMIC IDENTITY
+    Source: PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md
+    For Re(s)>1 the parity-signed sum of the negative primitive logarithmic derivatives
+    equals the negative logarithmic derivative of zeta(K_plus,s)^2 / zeta(K,s).
+    K = Q(zeta_N), K_plus is its maximal real subfield. Input: cyclotomic factorization.
 
-04  LITERATURE                           CONDITIONAL IMPLICATIONS
-    Gou-Wang-Xu: Dirichlet GRH + all-conductor primitive-family ratios conjecture -> sufficiently large binary Goldbach.
-    Huang-Li: reflected Mobius distribution beyond 1/2 + unconditional Bombieri-Vinogradov -> sufficiently large binary Goldbach.
-    Ziller-Morack: conjectured primorial paired Jacobsthal bound -> full binary Goldbach.
-    Source, quantifiers and finite-coverage conditions: PREPRINT_FORMALISATION/CONDITIONAL_ROUTES.md
-
-05  FINITE COVERAGE                      PUBLISHED COMPUTATION
-    Every even N from 4 through 4 * 10^18. This evidence can be combined with a proof covering every higher even target.
+04  AHVRPNT CHARACTER SUM                 PROJECT SOURCE
+    Source: PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md
+    The sharp-cutoff von Mangoldt sum connects to the finite prime sum through
+    subtraction of proper prime powers and the local factors at primes dividing N.

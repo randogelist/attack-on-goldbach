@@ -1,7 +1,7 @@
 # Goldbach and the even–odd character identity
 
 **Canonical theorem** · GOLDBACH_PARITY_ENERGY_IDENTITY  
-**Construction** · Finite ROOT, derived at B-Tier. The proof uses character orthogonality and elementary divisibility. Dedekind RH enters the subsequent analytic problem.
+**Construction** · Finite ROOT, derived at B-Tier. The proof uses character orthogonality and elementary divisibility.
 
 ## Statement
 
@@ -46,4 +46,14 @@ The source revision below is the one recorded by AHVRPNT. The lemma signatures w
 
 For each primitive character the project's resolvent hypothesis yields a sharp-cutoff von Mangoldt estimate with constants depending on that character. To obtain $A_\chi$ from its inducing character $\chi^\ast$ of conductor $f\mid N$, take the cutoff $N-1$, subtract proper prime powers, and subtract the prime terms for $p\mid N$ with $p\nmid f$. The last subtraction costs at most $\log N$ in absolute value. The finite ROOT uses all characters even though the arithmetic input begins with primitive ones. [Definition](https://github.com/randogelist/AHVRPNT/blob/03d04eadf1a3f54943ee2020a54492f552deaab7/project/src/AHVRPrimeBoundary.lean#L19-L21) · [Theorem and its hypothesis](https://github.com/randogelist/AHVRPNT/blob/03d04eadf1a3f54943ee2020a54492f552deaab7/project/src/AHVRPrimeTruncatedImport.lean#L67-L83)
 
-The missing estimate under Dedekind RH is simultaneous in the characters and pointwise in $N$. It must exclude equality between the two energies for each remaining even $N$ with composite $N/2$. A stronger published or conjectural estimate can enter only with its own hypotheses and range. [Conditional routes](CONDITIONAL_ROUTES.md)
+## A related cyclotomic identity
+
+Put $K=\mathbb Q(\zeta_N)$ and $K^+=\mathbb Q(\zeta_N+\zeta_N^{-1})$. Write $\chi^\ast$ for the primitive character inducing $\chi$ modulo $N$. Cyclotomic factorization gives $\zeta_K$ as the product of all $L(s,\chi^\ast)$. Complex conjugation corresponds to $-1$ in the Galois group, so the even characters give the product for $\zeta_{K^+}$. Dividing the even product by the odd product and taking the logarithmic derivative gives, for $\Re s>1$,
+
+$$
+\boxed{\displaystyle
+\sum_{\chi\bmod N}\chi(-1)\left(-\frac{L'}{L}(s,\chi^\ast)\right)
+=-\frac{d}{ds}\log\!\left(\frac{\zeta_{K^+}(s)^2}{\zeta_K(s)}\right).}
+$$
+
+This is a signed first moment. The Goldbach identity above uses a signed second moment. Both share the parity factor $\chi(-1)$ and both hold unconditionally on their stated domains. Dedekind RH provides context for estimates involving the zeros. [Cyclotomic factorization, MIT 18.785, Theorem 19.15](https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/mit18_785f21_full_lec.pdf)
