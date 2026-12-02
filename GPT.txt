@@ -1,0 +1,26 @@
+PROJECT := attack-on-goldbach
+MODE := B_TIER_DERIVATION
+BRANCH := main
+MACRO_TARGET := Assuming Dedekind RH for every number field, prove that every even natural N >= 4 is the sum of two primes.
+MACRO_STATUS := OPEN
+MESO_TARGET := GOLDBACH_PARITY_ENERGY_IDENTITY
+CONSTRUCTION := ROOT
+ROUTE := STRICT_FINITE_IDENTITY
+PREPARATION := A-TIERABLE for the finite identity only
+EVIDENCE := Mathematical derivation and static dependency inspection
+CANONICAL_SOURCE := PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md
+CONDITIONAL_ROUTES := PREPRINT_FORMALISATION/CONDITIONAL_ROUTES.md
+REGISTER := INDEX-WORTHY.txt
+
+WORKFLOW_PROVIDER := https://github.com/randogelist/workflows-paradise
+PROVIDER_BRANCH := main
+PROVIDER_PIN := b98c3977bab14e9e0eaaa5de3a8a1bb664fcf555
+PATCH_NOTES_OBSERVED_AT := b98c3977bab14e9e0eaaa5de3a8a1bb664fcf555
+PROVIDER_ENTRYPOINTS := README.md, GPT.txt, INDEX-WORTHY.txt, PATCH-NOTES.json
+AHVRPNT_SOURCE_PIN := randogelist/AHVRPNT@03d04eadf1a3f54943ee2020a54492f552deaab7
+MATHLIB_SOURCE_PIN := leanprover-community/mathlib4@db584cd6d46c92f209a44c0f1c829460d327499d
+
+NEXT_FINITE_STEP := Implement the exact signed norm-square identity and the diagonal term against the inspected orthogonality lemma.
+NEXT_ANALYTIC_STEP := Control the difference of the even and odd second moments at modulus N for each even N above the verified range with composite N/2.
+FINITE_COVERAGE := Published computational verification through 4 * 10^18. An asymptotic route requires overlap or additional finite coverage.
+FORMAL_PROOF_STATUS := Pending
