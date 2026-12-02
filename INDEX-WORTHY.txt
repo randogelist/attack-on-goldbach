@@ -37,3 +37,20 @@ ACTIVE  AHVR_GGH_WEAK_GOLDBACH_B           TERNARY BRIDGE | B-TIER CONDITIONAL
     Source: PREPRINT_FORMALISATION/GOLDBACH_PARITY_ENERGY.md
     The sharp-cutoff von Mangoldt sum connects to the finite prime sum through
     subtraction of proper prime powers and the local factors at primes dividing N.
+
+05  ALL-CHARACTER AHVR                    B-TIER PROVED | A-TIERABLE
+    Source: PREPRINT_FORMALISATION/AHVR_GGH_WEAK_GOLDBACH_B.md#the-b-tier-proof-of-ahvr
+    Compact Dirichlet GRH and the genus-one Hadamard expansion give NonprincipalDivisorSupply.
+    The principal witness and the native constructor give ArithmeticHilbertVectorResolvent.
+    The premise-free all-character Lean declaration awaits verification.
+
+06  AHVR IFF ORDINARY WEAK GOLDBACH       B-TIER DERIVED
+    Source: PREPRINT_FORMALISATION/AHVR_GGH_WEAK_GOLDBACH_B.md#ahvr-and-ordinary-weak-goldbach
+    The literal biconditional pairs the AHVR proof with Helfgott's theorem.
+    A forward route using AHVR restricts Dirichlet GRH to PlattGRH for odd N >= 10^27.
+    The external all-range theorem also takes binary Goldbach through 4 * 10^18.
+
+07  RESIDUE-CLASS TERNARY COUNTS          B-TIER QUANTITATIVE EQUIVALENCE
+    Source: PREPRINT_FORMALISATION/AHVR_GGH_WEAK_GOLDBACH_B.md#a-quantitative-ternary-converse
+    For every fixed reduced class, the weighted cumulative triple-count estimate
+    with error O_{q,eps}(X^(5/2+eps)) for each eps > 0 is equivalent to Dirichlet GRH and AHVR.
