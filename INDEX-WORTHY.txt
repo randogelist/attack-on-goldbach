@@ -1,5 +1,11 @@
 GOLDBACH IDENTITY REGISTER
 
+WEAK GOLDBACH SOURCE INDEX
+    PREPRINT_FORMALISATION/WEAK_GOLDBACH_ENDPOINT_INDEX.md
+    21 endpoint groups across 9 project repositories, with immutable source links, hypotheses and derived uses.
+    W01-W04 active manuscript; F01-F03 Fourier/energy; A01-A06 major arcs; C01-C03 finite arithmetic;
+    V01-V02 Vaughan inputs; S01-S03 related endpoints with narrower scope.
+
 ACTIVE  AHVR_GGH_WEAK_GOLDBACH_B           TERNARY BRIDGE | B-TIER CONDITIONAL
     Source: PREPRINT_FORMALISATION/AHVR_GGH_WEAK_GOLDBACH_B.md
     Odd N > 5. The ordered three-prime fiber is the N-th Fourier coefficient of the cube.

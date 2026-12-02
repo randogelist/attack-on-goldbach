@@ -10,6 +10,8 @@ G_3(N)=\int_0^1\left(\sum_{p<N}(\log p)e^{2\pi i p\alpha}\right)^3 e^{-2\pi iN\a
 $
 Phased AHVRPNT estimates on the major arcs, a GGH/Vaughan estimate on the minor arcs, and a finite base are the inputs to the project's conditional proof. The ternary theorem is known unconditionally. The native estimates and their common numerical threshold remain open within the project. [Ternary identity, certificate and first major-arc calculation](PREPRINT_FORMALISATION/AHVR_GGH_WEAK_GOLDBACH_B.md)
 
+[Indexed GitHub endpoints for the native ternary route](PREPRINT_FORMALISATION/WEAK_GOLDBACH_ENDPOINT_INDEX.md)
+
 ## The even–odd character identity
 
 Let $G(N)$ be the sum of $\log p\log r$ over ordered prime pairs $p+r=N$. Let $D(N)$ be $(\log(N/2))^2$ when $N/2$ is prime and zero otherwise. For every Dirichlet character modulo $N$ put $A_\chi=\sum_{p<N}\chi(p)\log p$, with the sum over primes. Then
